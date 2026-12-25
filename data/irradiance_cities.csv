@@ -1,0 +1,15 @@
+city,province,lat,lon,ghi_kwh_m2_day,temperature_c,electricity_tariff_rp_kwh
+Jakarta,DKI Jakarta,-6.21,106.85,4.35,29.0,1565
+Surabaya,Jawa Timur,-7.25,112.75,5.0,30.0,1600
+Medan,Sumatera Utara,3.59,98.67,4.2,29.0,1500
+Bandung,Jawa Barat,-6.92,107.61,4.55,25.5,1520
+Semarang,Jawa Tengah,-6.97,110.42,4.65,29.5,1500
+Makassar,Sulawesi Selatan,-5.14,119.43,4.9,30.0,1550
+Denpasar,Bali,-8.65,115.22,5.0,29.0,1620
+Kupang,Nusa Tenggara Timur,-10.17,123.61,5.55,30.5,1450
+Pontianak,Kalimantan Barat,-0.03,109.33,4.4,29.0,1520
+Balikpapan,Kalimantan Timur,-1.27,116.83,4.5,29.0,1650
+Jayapura,Papua,-2.53,140.72,4.3,28.5,1700
+Palembang,Sumatera Selatan,-2.99,104.76,4.5,29.5,1500
+Yogyakarta,DI Yogyakarta,-7.8,110.36,4.7,28.5,1520
+Manado,Sulawesi Utara,1.47,124.84,4.45,28.5,1600
